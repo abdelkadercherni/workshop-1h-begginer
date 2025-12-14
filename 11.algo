@@ -1,0 +1,13 @@
+ALGORITHM even_odd
+VAR
+  num: INTEGER
+BEGIN
+  Write("enter a number")
+  Read(num)
+
+  IF ( num % 2 = 1 ) THEN
+    Write("the number is odd")
+    ELSE 
+    Write("the number is even")
+  END_IF
+END

@@ -1,0 +1,16 @@
+ALGORITHM algorithm_calcuul
+VAR
+  a, b, sum: FLOAT; 
+  
+BEGIN
+  Write("enter the first number")
+  Read(a)
+
+  Write("enter the second number")
+  Read(b)
+
+
+  sum:= a+b;
+  Write("the sum of " + a + b + sum)
+  
+END

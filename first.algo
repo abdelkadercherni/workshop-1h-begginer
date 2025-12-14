@@ -1,0 +1,19 @@
+ALGORITHM algorithm_name
+VAR
+  name: STRING;
+  age: INTEGER;
+BEGIN
+  write("what is your name")
+  Read(name)
+
+  write("how old r u")
+
+  Read(age)
+
+  write("Hello" + name + "how old r u" + age)
+
+  
+
+
+
+END 

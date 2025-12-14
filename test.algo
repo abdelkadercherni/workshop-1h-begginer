@@ -1,0 +1,17 @@
+ALGORITHM algorithm_test
+VAR
+  name: STRING;
+  age: INTEGER;
+
+  a: INTEGER;
+  
+BEGIN
+  write("what is your name")
+  Read(name)
+
+  write("how old r u")
+  Read(age)
+
+  
+
+END
